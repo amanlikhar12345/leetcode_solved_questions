@@ -416,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/amanlikhar12345/leetcode_solved_questions/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/amanlikhar12345/leetcode_solved_questions/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/amanlikhar12345/leetcode_solved_questions/tree/master/0060-permutation-sequence) |
 ## Tree
@@ -462,4 +463,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/amanlikhar12345/leetcode_solved_questions/tree/master/3737-count-subarrays-with-majority-element-i) |
+## Linked List
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/amanlikhar12345/leetcode_solved_questions/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
